@@ -2,15 +2,21 @@
 
 [Description du sujet de stage]
 
-**# Installation**
+# **Installation**
 
 
 ## Comment configurer le fichier de configuration ? 
-_vrpn_Configure.h_ se trouve à la racine du dossier du projet. 
+**vrpn_Configure.h** se trouve à la racine du dossier du projet. 
 
 > Que modifier?
 
-Sur Linux : 
+###  Sur Linux 
 
-Sur Windows : 
+### Sur Windows : 
+
+1. On lance Cmake .. dans un dossier BUILD.
+1. Puis on ouvre sous Visual Studio le fichier .**sln** qu'on compile en Release et non en Debug.
+1. Dans le dossier **BUILD>server_src**. On copie le fichier **vrpn.cfg** dans le dossier Release. 
+
+
 
